@@ -1,0 +1,4 @@
+/Users/mikita/Documents/Embedded/FreeRTOS/STM32-RTOS/build/CMakeFiles/freertos.dir
+/Users/mikita/Documents/Embedded/FreeRTOS/STM32-RTOS/build/CMakeFiles/gameRTOS.elf.dir
+/Users/mikita/Documents/Embedded/FreeRTOS/STM32-RTOS/build/CMakeFiles/edit_cache.dir
+/Users/mikita/Documents/Embedded/FreeRTOS/STM32-RTOS/build/CMakeFiles/rebuild_cache.dir

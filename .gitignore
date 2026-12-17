@@ -43,6 +43,8 @@
 *.pdb
 
 .DS_Store
+.vscode
+build//cmake-build-*.
 
 # Kernel Module Compile Results
 *.mod*

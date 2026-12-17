@@ -1,0 +1,1719 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:21 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/Users/mikita/.opencode/bin/"
+      - "/Users/mikita/.local/bin/"
+      - "/Users/mikita/.yarn/bin/"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/"
+      - "/Users/mikita/.local/stm32cube/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/"
+      - "/Users/mikita/.cargo/bin/"
+    searched_directories:
+      - "/Users/mikita/.opencode/bin/uname"
+      - "/Users/mikita/.local/bin/uname"
+      - "/Users/mikita/.yarn/bin/uname"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/uname"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/uname"
+      - "/Users/mikita/.local/stm32cube/bin/uname"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/uname"
+      - "/usr/local/bin/uname"
+      - "/System/Cryptexes/App/usr/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64"
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/mikita/.cargo/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineSystem.cmake:215 (message)"
+      - "CMakeLists.txt:21 (project)"
+    message: |
+      The target system is: Generic -  - arm
+      The host system is: Darwin - 24.6.0 - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeUnixFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:21 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gmake"
+      - "make"
+      - "smake"
+    candidate_directories:
+      - "/Users/mikita/.opencode/bin/"
+      - "/Users/mikita/.local/bin/"
+      - "/Users/mikita/.yarn/bin/"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/"
+      - "/Users/mikita/.local/stm32cube/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/"
+      - "/Users/mikita/.cargo/bin/"
+    searched_directories:
+      - "/Users/mikita/.opencode/bin/gmake"
+      - "/Users/mikita/.local/bin/gmake"
+      - "/Users/mikita/.yarn/bin/gmake"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/gmake"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/gmake"
+      - "/Users/mikita/.local/stm32cube/bin/gmake"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/gmake"
+      - "/usr/local/bin/gmake"
+      - "/System/Cryptexes/App/usr/bin/gmake"
+      - "/usr/bin/gmake"
+      - "/bin/gmake"
+      - "/usr/sbin/gmake"
+      - "/sbin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/gmake"
+      - "/Library/Apple/usr/bin/gmake"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/gmake"
+      - "/Users/mikita/.cargo/bin/gmake"
+      - "/Users/mikita/.opencode/bin/make"
+      - "/Users/mikita/.local/bin/make"
+      - "/Users/mikita/.yarn/bin/make"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/make"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/make"
+      - "/Users/mikita/.local/stm32cube/bin/make"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/make"
+      - "/usr/local/bin/make"
+      - "/System/Cryptexes/App/usr/bin/make"
+    found: "/usr/bin/make"
+    search_context:
+      ENV{PATH}:
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64"
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/mikita/.cargo/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompiler.cmake:115 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:67 (_cmake_find_compiler_path)"
+      - "CMakeLists.txt:21 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm-none-eabi-gcc"
+    candidate_directories:
+      - "/Users/mikita/.opencode/bin/"
+      - "/Users/mikita/.local/bin/"
+      - "/Users/mikita/.yarn/bin/"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/"
+      - "/Users/mikita/.local/stm32cube/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/"
+      - "/Users/mikita/.cargo/bin/"
+    searched_directories:
+      - "/Users/mikita/.opencode/bin/arm-none-eabi-gcc"
+      - "/Users/mikita/.local/bin/arm-none-eabi-gcc"
+      - "/Users/mikita/.yarn/bin/arm-none-eabi-gcc"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/arm-none-eabi-gcc"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/arm-none-eabi-gcc"
+      - "/Users/mikita/.local/stm32cube/bin/arm-none-eabi-gcc"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/arm-none-eabi-gcc"
+    found: "/usr/local/bin/arm-none-eabi-gcc"
+    search_context:
+      ENV{PATH}:
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64"
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/mikita/.cargo/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:21 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/usr/local/share/cmake/Modules/"
+    found: "/usr/local/share/cmake/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64"
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/mikita/.cargo/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:21 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+      Compiler: /usr/local/bin/arm-none-eabi-gcc 
+      Build flags: -mcpu=cortex-m3;-mthumb;-ffunction-sections;-fdata-sections;-Wall
+      Id flags:  
+      
+      The output was:
+      1
+      /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld: /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-exit.o): in function `exit':
+      exit.c:(.text.exit+0x14): undefined reference to `_exit'
+      /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld: /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-closer.o): in function `_close_r':
+      closer.c:(.text._close_r+0xc): undefined reference to `_close'
+      /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld: /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lseekr.o): in function `_lseek_r':
+      lseekr.c:(.text._lseek_r+0x14): undefined reference to `_lseek'
+      /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld: /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-readr.o): in function `_read_r':
+      readr.c:(.text._read_r+0x14): undefined reference to `_read'
+      /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld: /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-sbrkr.o): in function `_sbrk_r':
+      sbrkr.c:(.text._sbrk_r+0xc): undefined reference to `_sbrk'
+      /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld: /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-writer.o): in function `_write_r':
+      writer.c:(.text._write_r+0x14): undefined reference to `_write'
+      collect2: error: ld returned 1 exit status
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:21 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/usr/local/share/cmake/Modules/"
+    found: "/usr/local/share/cmake/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64"
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/mikita/.cargo/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:21 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /usr/local/bin/arm-none-eabi-gcc 
+      Build flags: -mcpu=cortex-m3;-mthumb;-ffunction-sections;-fdata-sections;-Wall
+      Id flags: -c 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.o"
+      
+      The C compiler identification is GNU, found in:
+        /Users/mikita/Documents/Embedded/FreeRTOS/STM32-RTOS/build/CMakeFiles/4.5.1/CompilerIdC/CMakeCCompilerId.o
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:21 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm-none-eabi-ar"
+      - "ar"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/Users/mikita/.opencode/bin/"
+      - "/Users/mikita/.local/bin/"
+      - "/Users/mikita/.yarn/bin/"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/"
+      - "/Users/mikita/.local/stm32cube/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/"
+      - "/Users/mikita/.cargo/bin/"
+    found: "/usr/local/bin/arm-none-eabi-ar"
+    search_context:
+      ENV{PATH}:
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64"
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/mikita/.cargo/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:21 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm-none-eabi-ranlib"
+      - "ranlib"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/Users/mikita/.opencode/bin/"
+      - "/Users/mikita/.local/bin/"
+      - "/Users/mikita/.yarn/bin/"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/"
+      - "/Users/mikita/.local/stm32cube/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/"
+      - "/Users/mikita/.cargo/bin/"
+    found: "/usr/local/bin/arm-none-eabi-ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64"
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/mikita/.cargo/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:21 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm-none-eabi-strip"
+      - "strip"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/Users/mikita/.opencode/bin/"
+      - "/Users/mikita/.local/bin/"
+      - "/Users/mikita/.yarn/bin/"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/"
+      - "/Users/mikita/.local/stm32cube/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/"
+      - "/Users/mikita/.cargo/bin/"
+    found: "/usr/local/bin/arm-none-eabi-strip"
+    search_context:
+      ENV{PATH}:
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64"
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/mikita/.cargo/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:21 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm-none-eabi-ld"
+      - "ld"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/Users/mikita/.opencode/bin/"
+      - "/Users/mikita/.local/bin/"
+      - "/Users/mikita/.yarn/bin/"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/"
+      - "/Users/mikita/.local/stm32cube/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/"
+      - "/Users/mikita/.cargo/bin/"
+    found: "/usr/local/bin/arm-none-eabi-ld"
+    search_context:
+      ENV{PATH}:
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64"
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/mikita/.cargo/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:21 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm-none-eabi-nm"
+      - "nm"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/Users/mikita/.opencode/bin/"
+      - "/Users/mikita/.local/bin/"
+      - "/Users/mikita/.yarn/bin/"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/"
+      - "/Users/mikita/.local/stm32cube/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/"
+      - "/Users/mikita/.cargo/bin/"
+    found: "/usr/local/bin/arm-none-eabi-nm"
+    search_context:
+      ENV{PATH}:
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64"
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/mikita/.cargo/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:21 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm-none-eabi-objdump"
+      - "objdump"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/Users/mikita/.opencode/bin/"
+      - "/Users/mikita/.local/bin/"
+      - "/Users/mikita/.yarn/bin/"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/"
+      - "/Users/mikita/.local/stm32cube/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/"
+      - "/Users/mikita/.cargo/bin/"
+    found: "/usr/local/bin/arm-none-eabi-objdump"
+    search_context:
+      ENV{PATH}:
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64"
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/mikita/.cargo/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:21 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm-none-eabi-readelf"
+      - "readelf"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/Users/mikita/.opencode/bin/"
+      - "/Users/mikita/.local/bin/"
+      - "/Users/mikita/.yarn/bin/"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/"
+      - "/Users/mikita/.local/stm32cube/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/"
+      - "/Users/mikita/.cargo/bin/"
+    found: "/usr/local/bin/arm-none-eabi-readelf"
+    search_context:
+      ENV{PATH}:
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64"
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/mikita/.cargo/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:21 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm-none-eabi-dlltool"
+      - "dlltool"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/Users/mikita/.opencode/bin/"
+      - "/Users/mikita/.local/bin/"
+      - "/Users/mikita/.yarn/bin/"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/"
+      - "/Users/mikita/.local/stm32cube/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/"
+      - "/Users/mikita/.cargo/bin/"
+    searched_directories:
+      - "/usr/local/bin/arm-none-eabi-dlltool"
+      - "/Users/mikita/.opencode/bin/arm-none-eabi-dlltool"
+      - "/Users/mikita/.local/bin/arm-none-eabi-dlltool"
+      - "/Users/mikita/.yarn/bin/arm-none-eabi-dlltool"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/arm-none-eabi-dlltool"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/arm-none-eabi-dlltool"
+      - "/Users/mikita/.local/stm32cube/bin/arm-none-eabi-dlltool"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/arm-none-eabi-dlltool"
+      - "/System/Cryptexes/App/usr/bin/arm-none-eabi-dlltool"
+      - "/usr/bin/arm-none-eabi-dlltool"
+      - "/bin/arm-none-eabi-dlltool"
+      - "/usr/sbin/arm-none-eabi-dlltool"
+      - "/sbin/arm-none-eabi-dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm-none-eabi-dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm-none-eabi-dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm-none-eabi-dlltool"
+      - "/Library/Apple/usr/bin/arm-none-eabi-dlltool"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/arm-none-eabi-dlltool"
+      - "/Users/mikita/.cargo/bin/arm-none-eabi-dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/Users/mikita/.opencode/bin/dlltool"
+      - "/Users/mikita/.local/bin/dlltool"
+      - "/Users/mikita/.yarn/bin/dlltool"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/dlltool"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/dlltool"
+      - "/Users/mikita/.local/stm32cube/bin/dlltool"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/dlltool"
+      - "/System/Cryptexes/App/usr/bin/dlltool"
+      - "/usr/bin/dlltool"
+      - "/bin/dlltool"
+      - "/usr/sbin/dlltool"
+      - "/sbin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/dlltool"
+      - "/Library/Apple/usr/bin/dlltool"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/dlltool"
+      - "/Users/mikita/.cargo/bin/dlltool"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64"
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/mikita/.cargo/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:21 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm-none-eabi-addr2line"
+      - "addr2line"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/Users/mikita/.opencode/bin/"
+      - "/Users/mikita/.local/bin/"
+      - "/Users/mikita/.yarn/bin/"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/"
+      - "/Users/mikita/.local/stm32cube/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/"
+      - "/Users/mikita/.cargo/bin/"
+    found: "/usr/local/bin/arm-none-eabi-addr2line"
+    search_context:
+      ENV{PATH}:
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64"
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/mikita/.cargo/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:21 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm-none-eabi-tapi"
+      - "tapi"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/Users/mikita/.opencode/bin/"
+      - "/Users/mikita/.local/bin/"
+      - "/Users/mikita/.yarn/bin/"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/"
+      - "/Users/mikita/.local/stm32cube/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/"
+      - "/Users/mikita/.cargo/bin/"
+    searched_directories:
+      - "/usr/local/bin/arm-none-eabi-tapi"
+      - "/Users/mikita/.opencode/bin/arm-none-eabi-tapi"
+      - "/Users/mikita/.local/bin/arm-none-eabi-tapi"
+      - "/Users/mikita/.yarn/bin/arm-none-eabi-tapi"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/arm-none-eabi-tapi"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/arm-none-eabi-tapi"
+      - "/Users/mikita/.local/stm32cube/bin/arm-none-eabi-tapi"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/arm-none-eabi-tapi"
+      - "/System/Cryptexes/App/usr/bin/arm-none-eabi-tapi"
+      - "/usr/bin/arm-none-eabi-tapi"
+      - "/bin/arm-none-eabi-tapi"
+      - "/usr/sbin/arm-none-eabi-tapi"
+      - "/sbin/arm-none-eabi-tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/arm-none-eabi-tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/arm-none-eabi-tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/arm-none-eabi-tapi"
+      - "/Library/Apple/usr/bin/arm-none-eabi-tapi"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/arm-none-eabi-tapi"
+      - "/Users/mikita/.cargo/bin/arm-none-eabi-tapi"
+      - "/usr/local/bin/tapi"
+      - "/Users/mikita/.opencode/bin/tapi"
+      - "/Users/mikita/.local/bin/tapi"
+      - "/Users/mikita/.yarn/bin/tapi"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/tapi"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/tapi"
+      - "/Users/mikita/.local/stm32cube/bin/tapi"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/tapi"
+      - "/System/Cryptexes/App/usr/bin/tapi"
+      - "/usr/bin/tapi"
+      - "/bin/tapi"
+      - "/usr/sbin/tapi"
+      - "/sbin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/tapi"
+      - "/Library/Apple/usr/bin/tapi"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/tapi"
+      - "/Users/mikita/.cargo/bin/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64"
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/mikita/.cargo/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:202 (include)"
+      - "CMakeLists.txt:21 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm-none-eabi-gcc-ar-14.2"
+      - "arm-none-eabi-gcc-ar-14"
+      - "arm-none-eabi-gcc-ar14"
+      - "arm-none-eabi-gcc-ar"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/Users/mikita/.opencode/bin/"
+      - "/Users/mikita/.local/bin/"
+      - "/Users/mikita/.yarn/bin/"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/"
+      - "/Users/mikita/.local/stm32cube/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/"
+      - "/Users/mikita/.cargo/bin/"
+    searched_directories:
+      - "/usr/local/bin/arm-none-eabi-gcc-ar-14.2"
+      - "/usr/local/bin/arm-none-eabi-gcc-ar-14"
+      - "/usr/local/bin/arm-none-eabi-gcc-ar14"
+    found: "/usr/local/bin/arm-none-eabi-gcc-ar"
+    search_context:
+      ENV{PATH}:
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64"
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/mikita/.cargo/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:33 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:202 (include)"
+      - "CMakeLists.txt:21 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm-none-eabi-gcc-ranlib-14.2"
+      - "arm-none-eabi-gcc-ranlib-14"
+      - "arm-none-eabi-gcc-ranlib14"
+      - "arm-none-eabi-gcc-ranlib"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/Users/mikita/.opencode/bin/"
+      - "/Users/mikita/.local/bin/"
+      - "/Users/mikita/.yarn/bin/"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/"
+      - "/Users/mikita/.local/stm32cube/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/"
+      - "/Users/mikita/.cargo/bin/"
+    searched_directories:
+      - "/usr/local/bin/arm-none-eabi-gcc-ranlib-14.2"
+      - "/usr/local/bin/arm-none-eabi-gcc-ranlib-14"
+      - "/usr/local/bin/arm-none-eabi-gcc-ranlib14"
+    found: "/usr/local/bin/arm-none-eabi-gcc-ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64"
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/mikita/.cargo/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompiler.cmake:115 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineASMCompiler.cmake:64 (_cmake_find_compiler_path)"
+      - "CMakeLists.txt:21 (project)"
+    mode: "program"
+    variable: "CMAKE_ASM_COMPILER_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm-none-eabi-gcc"
+    candidate_directories:
+      - "/Users/mikita/.opencode/bin/"
+      - "/Users/mikita/.local/bin/"
+      - "/Users/mikita/.yarn/bin/"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/"
+      - "/Users/mikita/.local/stm32cube/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/"
+      - "/Users/mikita/.cargo/bin/"
+    searched_directories:
+      - "/Users/mikita/.opencode/bin/arm-none-eabi-gcc"
+      - "/Users/mikita/.local/bin/arm-none-eabi-gcc"
+      - "/Users/mikita/.yarn/bin/arm-none-eabi-gcc"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/arm-none-eabi-gcc"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/arm-none-eabi-gcc"
+      - "/Users/mikita/.local/stm32cube/bin/arm-none-eabi-gcc"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/arm-none-eabi-gcc"
+    found: "/usr/local/bin/arm-none-eabi-gcc"
+    search_context:
+      ENV{PATH}:
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64"
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/mikita/.cargo/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:1392 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineASMCompiler.cmake:174 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "CMakeLists.txt:21 (project)"
+    message: |
+      Checking whether the ASM compiler is GNU using "--version" matched "(GNU assembler)|(GCC)|(Free Software Foundation)":
+      arm-none-eabi-gcc (Arm GNU Toolchain 14.2.Rel1 (Build arm-14.52)) 14.2.1 20241119
+      Copyright (C) 2024 Free Software Foundation, Inc.
+      This is free software; see the source for copying conditions.  There is NO
+      warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineASMCompiler.cmake:271 (include)"
+      - "CMakeLists.txt:21 (project)"
+    mode: "program"
+    variable: "CMAKE_ASM_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm-none-eabi-gcc-ar-"
+      - "arm-none-eabi-gcc-ar-"
+      - "arm-none-eabi-gcc-ar"
+      - "arm-none-eabi-gcc-ar"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/Users/mikita/.opencode/bin/"
+      - "/Users/mikita/.local/bin/"
+      - "/Users/mikita/.yarn/bin/"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/"
+      - "/Users/mikita/.local/stm32cube/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/"
+      - "/Users/mikita/.cargo/bin/"
+    searched_directories:
+      - "/usr/local/bin/arm-none-eabi-gcc-ar-"
+      - "/usr/local/bin/arm-none-eabi-gcc-ar-"
+    found: "/usr/local/bin/arm-none-eabi-gcc-ar"
+    search_context:
+      ENV{PATH}:
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64"
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/mikita/.cargo/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:33 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineASMCompiler.cmake:271 (include)"
+      - "CMakeLists.txt:21 (project)"
+    mode: "program"
+    variable: "CMAKE_ASM_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm-none-eabi-gcc-ranlib-"
+      - "arm-none-eabi-gcc-ranlib-"
+      - "arm-none-eabi-gcc-ranlib"
+      - "arm-none-eabi-gcc-ranlib"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/Users/mikita/.opencode/bin/"
+      - "/Users/mikita/.local/bin/"
+      - "/Users/mikita/.yarn/bin/"
+      - "/Users/mikita/.config/yarn/global/node_modules/.bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64/"
+      - "/Users/mikita/.local/stm32cube/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.13/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64/"
+      - "/Users/mikita/.cargo/bin/"
+    searched_directories:
+      - "/usr/local/bin/arm-none-eabi-gcc-ranlib-"
+      - "/usr/local/bin/arm-none-eabi-gcc-ranlib-"
+    found: "/usr/local/bin/arm-none-eabi-gcc-ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-core-1.5.0-darwin-x64/resources/binaries/darwin/x86_64"
+        - "/Users/mikita/.vscode/extensions/stmicroelectronics.stm32cube-ide-build-cmake-1.47.0-darwin-x64/resources/cube-cmake/darwin/x86_64"
+        - "/Users/mikita/.opencode/bin"
+        - "/Users/mikita/.local/bin"
+        - "/Users/mikita/.yarn/bin"
+        - "/Users/mikita/.config/yarn/global/node_modules/.bin"
+        - "/Users/mikita/.local/stm32cube/bin"
+        - "/Library/Frameworks/Python.framework/Versions/3.13/bin"
+        - "/Users/mikita/.cargo/bin"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:21 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/Users/mikita/Documents/Embedded/FreeRTOS/STM32-RTOS/build/CMakeFiles/CMakeScratch/TryCompile-rKLpVl"
+      binary: "/Users/mikita/Documents/Embedded/FreeRTOS/STM32-RTOS/build/CMakeFiles/CMakeScratch/TryCompile-rKLpVl"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-mcpu=cortex-m3 -mthumb -ffunction-sections -fdata-sections -Wall"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-mcpu=cortex-m3 -mthumb --specs=nano.specs --specs=nosys.specs"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: '/Users/mikita/Documents/Embedded/FreeRTOS/STM32-RTOS/build/CMakeFiles/CMakeScratch/TryCompile-rKLpVl'
+        
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_b038c/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_b038c.dir/build.make CMakeFiles/cmTC_b038c.dir/build
+        Building C object CMakeFiles/cmTC_b038c.dir/CMakeCCompilerABI.c.obj
+        /usr/local/bin/arm-none-eabi-gcc   -mcpu=cortex-m3 -mthumb -ffunction-sections -fdata-sections -Wall    -v -o CMakeFiles/cmTC_b038c.dir/CMakeCCompilerABI.c.obj -c /usr/local/share/cmake/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/usr/local/bin/arm-none-eabi-gcc
+        Target: arm-none-eabi
+        Configured with: /Volumes/data/jenkins/workspace/GNU-toolchain/arm-14/src/gcc/configure --target=arm-none-eabi --prefix=/Volumes/data/jenkins/workspace/GNU-toolchain/arm-14/build-arm-none-eabi/install --with-gmp=/Volumes/data/jenkins/workspace/GNU-toolchain/arm-14/build-arm-none-eabi/host-tools --with-mpfr=/Volumes/data/jenkins/workspace/GNU-toolchain/arm-14/build-arm-none-eabi/host-tools --with-mpc=/Volumes/data/jenkins/workspace/GNU-toolchain/arm-14/build-arm-none-eabi/host-tools --with-isl=/Volumes/data/jenkins/workspace/GNU-toolchain/arm-14/build-arm-none-eabi/host-tools --disable-shared --disable-nls --disable-threads --disable-tls --enable-checking=release --enable-languages=c,c++,fortran --with-newlib --with-gnu-as --with-headers=yes --with-gnu-ld --with-native-system-header-dir=/include --with-sysroot=/Volumes/data/jenkins/workspace/GNU-toolchain/arm-14/build-arm-none-eabi/install/arm-none-eabi --with-bugurl=https://bugs.linaro.org/ --with-multilib-list=aprofile,rmprofile --with-pkgversion='Arm GNU Toolchain 14.2.Rel1 (Build arm-14.52)'
+        Thread model: single
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 14.2.1 20241119 (Arm GNU Toolchain 14.2.Rel1 (Build arm-14.52)) 
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m3' '-mthumb' '-ffunction-sections' '-fdata-sections' '-Wall' '-v' '-o' 'CMakeFiles/cmTC_b038c.dir/CMakeCCompilerABI.c.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv7-m' '-march=armv7-m' '-dumpdir' 'CMakeFiles/cmTC_b038c.dir/'
+         /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/14.2.1/cc1 -quiet -v -imultilib thumb/v7-m/nofp -iprefix /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/ -isysroot /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../arm-none-eabi -D__USES_INITFINI__ /usr/local/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_b038c.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -mlibarch=armv7-m -march=armv7-m -Wall -version -ffunction-sections -fdata-sections -o /var/folders/7m/37zpq6hd42b7nwzb895qn_cr0000gn/T//ccGtBb7x.s
+        GNU C17 (Arm GNU Toolchain 14.2.Rel1 (Build arm-14.52)) version 14.2.1 20241119 (arm-none-eabi)
+        	compiled by GNU C version Apple LLVM 13.0.0 (clang-1300.0.29.30), GMP version 6.2.1, MPFR version 3.1.6, MPC version 1.0.3, isl version isl-0.15-1-g835ea3a-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/../../lib/gcc/arm-none-eabi/14.2.1/include"
+        ignoring nonexistent directory "/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../arm-none-eabi/usr/local/include"
+        ignoring duplicate directory "/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/../../lib/gcc/arm-none-eabi/14.2.1/include-fixed"
+        ignoring duplicate directory "/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/../../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/include"
+        ignoring duplicate directory "/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../arm-none-eabi/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/include
+         /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/include-fixed
+         /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/include
+        End of search list.
+        Compiler executable checksum: 4c21e8f96ac6344ff74f74ecbf8df544
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m3' '-mthumb' '-ffunction-sections' '-fdata-sections' '-Wall' '-v' '-o' 'CMakeFiles/cmTC_b038c.dir/CMakeCCompilerABI.c.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv7-m' '-march=armv7-m' '-dumpdir' 'CMakeFiles/cmTC_b038c.dir/'
+         /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/as -v -march=armv7-m -mfloat-abi=soft -meabi=5 -o CMakeFiles/cmTC_b038c.dir/CMakeCCompilerABI.c.obj /var/folders/7m/37zpq6hd42b7nwzb895qn_cr0000gn/T//ccGtBb7x.s
+        GNU assembler version 2.43.1 (arm-none-eabi) using BFD version (Arm GNU Toolchain 14.2.Rel1 (Build arm-14.52)) 2.43.1.20241119
+        COMPILER_PATH=/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/14.2.1/:/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../libexec/gcc/:/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/
+        LIBRARY_PATH=/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/:/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/:/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v7-m/nofp/:/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/:/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/:/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/:/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m3' '-mthumb' '-ffunction-sections' '-fdata-sections' '-Wall' '-v' '-o' 'CMakeFiles/cmTC_b038c.dir/CMakeCCompilerABI.c.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv7-m' '-march=armv7-m' '-dumpdir' 'CMakeFiles/cmTC_b038c.dir/CMakeCCompilerABI.c.'
+        Linking C static library libcmTC_b038c.a
+        /usr/local/bin/cmake -P CMakeFiles/cmTC_b038c.dir/cmake_clean_target.cmake
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b038c.dir/link.txt --verbose=1
+        /usr/local/bin/arm-none-eabi-ar qc libcmTC_b038c.a CMakeFiles/cmTC_b038c.dir/CMakeCCompilerABI.c.obj
+        /usr/local/bin/arm-none-eabi-ranlib libcmTC_b038c.a
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:21 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/include]
+          add: [/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/include-fixed]
+          add: [/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/include]
+        end of search list found
+        collapse include dir [/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/include] ==> [/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/lib/gcc/arm-none-eabi/14.2.1/include]
+        collapse include dir [/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/include-fixed] ==> [/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/lib/gcc/arm-none-eabi/14.2.1/include-fixed]
+        collapse include dir [/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/include] ==> [/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/arm-none-eabi/include]
+        implicit include dirs: [/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/lib/gcc/arm-none-eabi/14.2.1/include;/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/lib/gcc/arm-none-eabi/14.2.1/include-fixed;/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/arm-none-eabi/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:21 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
+        ignore line: [Change Dir: '/Users/mikita/Documents/Embedded/FreeRTOS/STM32-RTOS/build/CMakeFiles/CMakeScratch/TryCompile-rKLpVl']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_b038c/fast]
+        ignore line: [/Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_b038c.dir/build.make CMakeFiles/cmTC_b038c.dir/build]
+        ignore line: [Building C object CMakeFiles/cmTC_b038c.dir/CMakeCCompilerABI.c.obj]
+        ignore line: [/usr/local/bin/arm-none-eabi-gcc   -mcpu=cortex-m3 -mthumb -ffunction-sections -fdata-sections -Wall    -v -o CMakeFiles/cmTC_b038c.dir/CMakeCCompilerABI.c.obj -c /usr/local/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/local/bin/arm-none-eabi-gcc]
+        ignore line: [Target: arm-none-eabi]
+        ignore line: [Configured with: /Volumes/data/jenkins/workspace/GNU-toolchain/arm-14/src/gcc/configure --target=arm-none-eabi --prefix=/Volumes/data/jenkins/workspace/GNU-toolchain/arm-14/build-arm-none-eabi/install --with-gmp=/Volumes/data/jenkins/workspace/GNU-toolchain/arm-14/build-arm-none-eabi/host-tools --with-mpfr=/Volumes/data/jenkins/workspace/GNU-toolchain/arm-14/build-arm-none-eabi/host-tools --with-mpc=/Volumes/data/jenkins/workspace/GNU-toolchain/arm-14/build-arm-none-eabi/host-tools --with-isl=/Volumes/data/jenkins/workspace/GNU-toolchain/arm-14/build-arm-none-eabi/host-tools --disable-shared --disable-nls --disable-threads --disable-tls --enable-checking=release --enable-languages=c,c++,fortran --with-newlib --with-gnu-as --with-headers=yes --with-gnu-ld --with-native-system-header-dir=/include --with-sysroot=/Volumes/data/jenkins/workspace/GNU-toolchain/arm-14/build-arm-none-eabi/install/arm-none-eabi --with-bugurl=https://bugs.linaro.org/ --with-multilib-list=aprofile,rmprofile --with-pkgversion='Arm GNU Toolchain 14.2.Rel1 (Build arm-14.52)']
+        ignore line: [Thread model: single]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 14.2.1 20241119 (Arm GNU Toolchain 14.2.Rel1 (Build arm-14.52)) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m3' '-mthumb' '-ffunction-sections' '-fdata-sections' '-Wall' '-v' '-o' 'CMakeFiles/cmTC_b038c.dir/CMakeCCompilerABI.c.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv7-m' '-march=armv7-m' '-dumpdir' 'CMakeFiles/cmTC_b038c.dir/']
+        ignore line: [ /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/14.2.1/cc1 -quiet -v -imultilib thumb/v7-m/nofp -iprefix /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/ -isysroot /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../arm-none-eabi -D__USES_INITFINI__ /usr/local/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_b038c.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mcpu=cortex-m3 -mthumb -mfloat-abi=soft -mlibarch=armv7-m -march=armv7-m -Wall -version -ffunction-sections -fdata-sections -o /var/folders/7m/37zpq6hd42b7nwzb895qn_cr0000gn/T//ccGtBb7x.s]
+        ignore line: [GNU C17 (Arm GNU Toolchain 14.2.Rel1 (Build arm-14.52)) version 14.2.1 20241119 (arm-none-eabi)]
+        ignore line: [	compiled by GNU C version Apple LLVM 13.0.0 (clang-1300.0.29.30)  GMP version 6.2.1  MPFR version 3.1.6  MPC version 1.0.3  isl version isl-0.15-1-g835ea3a-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/../../lib/gcc/arm-none-eabi/14.2.1/include"]
+        ignore line: [ignoring nonexistent directory "/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../arm-none-eabi/usr/local/include"]
+        ignore line: [ignoring duplicate directory "/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/../../lib/gcc/arm-none-eabi/14.2.1/include-fixed"]
+        ignore line: [ignoring duplicate directory "/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/../../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/include"]
+        ignore line: [ignoring duplicate directory "/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../arm-none-eabi/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/include]
+        ignore line: [ /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/include-fixed]
+        ignore line: [ /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 4c21e8f96ac6344ff74f74ecbf8df544]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m3' '-mthumb' '-ffunction-sections' '-fdata-sections' '-Wall' '-v' '-o' 'CMakeFiles/cmTC_b038c.dir/CMakeCCompilerABI.c.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv7-m' '-march=armv7-m' '-dumpdir' 'CMakeFiles/cmTC_b038c.dir/']
+        ignore line: [ /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/as -v -march=armv7-m -mfloat-abi=soft -meabi=5 -o CMakeFiles/cmTC_b038c.dir/CMakeCCompilerABI.c.obj /var/folders/7m/37zpq6hd42b7nwzb895qn_cr0000gn/T//ccGtBb7x.s]
+        ignore line: [GNU assembler version 2.43.1 (arm-none-eabi) using BFD version (Arm GNU Toolchain 14.2.Rel1 (Build arm-14.52)) 2.43.1.20241119]
+        ignore line: [COMPILER_PATH=/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../libexec/gcc/arm-none-eabi/14.2.1/:/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../libexec/gcc/:/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/]
+        ignore line: [LIBRARY_PATH=/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/:/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/:/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/thumb/v7-m/nofp/:/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/:/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/:/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/:/Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/bin/../arm-none-eabi/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m3' '-mthumb' '-ffunction-sections' '-fdata-sections' '-Wall' '-v' '-o' 'CMakeFiles/cmTC_b038c.dir/CMakeCCompilerABI.c.obj' '-c' '-mfloat-abi=soft' '-mlibarch=armv7-m' '-march=armv7-m' '-dumpdir' 'CMakeFiles/cmTC_b038c.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C static library libcmTC_b038c.a]
+        ignore line: [/usr/local/bin/cmake -P CMakeFiles/cmTC_b038c.dir/cmake_clean_target.cmake]
+        ignore line: [/usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b038c.dir/link.txt --verbose=1]
+        ignore line: [/usr/local/bin/arm-none-eabi-ar qc libcmTC_b038c.a CMakeFiles/cmTC_b038c.dir/CMakeCCompilerABI.c.obj]
+        ignore line: [/usr/local/bin/arm-none-eabi-ranlib libcmTC_b038c.a]
+        ignore line: []
+        ignore line: []
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+...

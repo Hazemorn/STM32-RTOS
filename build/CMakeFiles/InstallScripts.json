@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/mikita/Documents/Embedded/FreeRTOS/STM32-RTOS/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
